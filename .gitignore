@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# macOS files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# Ollama cache (if any)
+.ollama/
